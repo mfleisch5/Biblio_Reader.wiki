@@ -1,0 +1,2 @@
+* [https://scholar.google.com/robots.txt](https://scholar.google.com/robots.txt)
+* [https://scholar.google.com/intl/en/scholar/help.html#export](https://scholar.google.com/intl/en/scholar/help.html#export)
