@@ -1,2 +1,3 @@
 * [https://scholar.google.com/robots.txt](https://scholar.google.com/robots.txt)
 * [https://scholar.google.com/intl/en/scholar/help.html#export](https://scholar.google.com/intl/en/scholar/help.html#export)
+* [You might see "Our systems have detected unusual traffic from your computer network" if it seems like a computer or phone on your network is sending automated traffic to Google.](https://support.google.com/websearch/answer/86640)
