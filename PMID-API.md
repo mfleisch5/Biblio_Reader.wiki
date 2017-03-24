@@ -1,4 +1,4 @@
-* use '+'s for whitespace instead of ' ' or '%20'
+* use `+`s for whitespace instead of ` ` or `%20`
 
 REST URL: `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?`
 
