@@ -1,4 +1,5 @@
 * [https://www.altmetric.com/products/altmetric-api/](https://www.altmetric.com/products/altmetric-api/)
+* [https://scholar.google.com/citations?view_op=top_venues&hl=en](https://scholar.google.com/citations?view_op=top_venues&hl=en)
 * [http://eigenfactor.org/projects/journalRank/journalsearch.php](http://eigenfactor.org/projects/journalRank/journalsearch.php)
 * [http://eigenfactor.org/projects/openAccess/oa.php](http://eigenfactor.org/projects/openAccess/oa.php)
 * [http://eigenfactor.org/projects/subscriptionCost/costeffectiveness.php](http://eigenfactor.org/projects/subscriptionCost/costeffectiveness.php)
