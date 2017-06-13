@@ -4,3 +4,4 @@
 * [http://eigenfactor.org/projects/openAccess/oa.php](http://eigenfactor.org/projects/openAccess/oa.php)
 * [http://eigenfactor.org/projects/subscriptionCost/costeffectiveness.php](http://eigenfactor.org/projects/subscriptionCost/costeffectiveness.php)
 * [http://apps.webofknowledge.com.proxy.wexler.hunter.cuny.edu/WOS_GeneralSearch_input.do?product=WOS&search_mode=GeneralSearch&SID=1EHKe25agEwd4ALB71w&preferencesSaved=&editions=SCI](http://apps.webofknowledge.com.proxy.wexler.hunter.cuny.edu/WOS_GeneralSearch_input.do?product=WOS&search_mode=GeneralSearch&SID=1EHKe25agEwd4ALB71w&preferencesSaved=&editions=SCI)
+* [https://pypi.python.org/pypi/wos](https://pypi.python.org/pypi/wos)
